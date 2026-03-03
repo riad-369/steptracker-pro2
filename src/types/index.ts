@@ -3,6 +3,12 @@ export interface StepEntry {
   steps: number;
 }
 
+export interface WeekEntry {
+  week_start: string;
+  week_end: string;
+  steps: number;
+}
+
 export interface UserStats {
   id: string;
   name: string;
@@ -10,7 +16,8 @@ export interface UserStats {
   totalSteps: number;
   points: number;
   improvementPercentage: number;
-  history: StepEntry[];
+  history: StepEntry[];       // daily history (for individual charts)
+  weeklyHistory: WeekEntry[]; // weekly history (for group charts)
 }
 
 export interface GroupStats {

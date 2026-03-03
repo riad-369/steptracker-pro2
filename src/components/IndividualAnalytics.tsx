@@ -9,7 +9,7 @@ interface Props {
 }
 
 export default function IndividualAnalytics({ user, groupStats, allUsers }: Props) {
-    const chartData = [...user.history].slice(-7);
+    const chartData = [...user.weeklyHistory];
     const avgSteps = Math.round(user.totalSteps / user.history.length);
     const bestDay = [...user.history].sort((a, b) => b.steps - a.steps)[0];
 
@@ -106,7 +106,7 @@ export default function IndividualAnalytics({ user, groupStats, allUsers }: Prop
 
             <div style={{ display: 'flex', gap: '24px', flexWrap: 'wrap', marginTop: '48px' }}>
                 <div style={{ flex: '2 1 400px' }}>
-                    <h3 style={{ marginBottom: '24px', color: 'var(--text-muted)' }}>Activity History (Last 7 Days)</h3>
+                    <h3 style={{ marginBottom: '24px', color: 'var(--text-muted)' }}>Weekly Step History (All Weeks)</h3>
                     <div className="chart-container glass-panel">
                         <ResponsiveContainer width="100%" height="100%">
                             <BarChart data={chartData} margin={{ top: 10, right: 30, left: 0, bottom: 0 }}>
@@ -117,7 +117,7 @@ export default function IndividualAnalytics({ user, groupStats, allUsers }: Prop
                                     </linearGradient>
                                 </defs>
                                 <CartesianGrid strokeDasharray="3 3" stroke="var(--glass-border)" vertical={false} />
-                                <XAxis dataKey="date" stroke="var(--text-muted)" tickMargin={10} />
+                                <XAxis dataKey="week_start" stroke="var(--text-muted)" tickMargin={10} />
                                 <YAxis stroke="var(--text-muted)" tickFormatter={(value) => `${value / 1000}k`} />
                                 <Tooltip
                                     contentStyle={{ backgroundColor: 'var(--bg-dark)', borderColor: 'var(--glass-border)', borderRadius: '8px' }}

@@ -15,7 +15,7 @@ function App() {
       case 'leaderboard':
         return <Leaderboard users={mockUsers} onSelectUser={(id: string) => { setSelectedUserId(id); setActiveTab('individual'); }} />;
       case 'group':
-        return <GroupAnalytics stats={mockGroupStats} users={mockUsers} />;
+        return <GroupAnalytics stats={mockGroupStats} users={mockUsers} onSelectUser={(id: string) => { setSelectedUserId(id); setActiveTab('individual'); }} />;
       case 'individual':
         return <IndividualAnalytics user={mockUsers.find(u => u.id === selectedUserId) || mockUsers[0]} groupStats={mockGroupStats} allUsers={mockUsers} />;
       default:
