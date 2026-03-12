@@ -21,6 +21,7 @@ const realData: Record<string, WeekEntry[]> = {
         { week_start: '2026-02-09', week_end: '2026-02-15', steps: 87871 },
         { week_start: '2026-02-16', week_end: '2026-02-22', steps: 62596 },
         { week_start: '2026-02-23', week_end: '2026-03-01', steps: 60270 },
+        { week_start: '2026-03-02', week_end: '2026-03-08', steps: 67470 },
     ],
     'Keith': [
         { week_start: '2026-01-12', week_end: '2026-01-18', steps: 23976 },
@@ -30,15 +31,17 @@ const realData: Record<string, WeekEntry[]> = {
         { week_start: '2026-02-09', week_end: '2026-02-15', steps: 47051 },
         { week_start: '2026-02-16', week_end: '2026-02-22', steps: 25021 },
         { week_start: '2026-02-23', week_end: '2026-03-01', steps: 34393 },
+        { week_start: '2026-03-02', week_end: '2026-03-08', steps: 17212 },
     ],
     'Hari': [
         { week_start: '2026-01-12', week_end: '2026-01-18', steps: 39056 },
         { week_start: '2026-01-19', week_end: '2026-01-25', steps: 22940 },
         { week_start: '2026-01-26', week_end: '2026-02-01', steps: 10936 },
         { week_start: '2026-02-02', week_end: '2026-02-08', steps: 16071 },
-        { week_start: '2026-02-09', week_end: '2026-02-15', steps: 0 },
+        { week_start: '2026-02-09', week_end: '2026-02-15', steps: 10000 },
         { week_start: '2026-02-16', week_end: '2026-02-22', steps: 11217 },
-        { week_start: '2026-02-23', week_end: '2026-03-01', steps: 0 },
+        { week_start: '2026-02-23', week_end: '2026-03-01', steps: 15000 },
+        { week_start: '2026-03-02', week_end: '2026-03-08', steps: 10000 },
     ],
     'Victoria': [
         { week_start: '2026-01-12', week_end: '2026-01-18', steps: 30160 },
@@ -48,6 +51,7 @@ const realData: Record<string, WeekEntry[]> = {
         { week_start: '2026-02-09', week_end: '2026-02-15', steps: 57004 },
         { week_start: '2026-02-16', week_end: '2026-02-22', steps: 46579 },
         { week_start: '2026-02-23', week_end: '2026-03-01', steps: 69893 },
+        { week_start: '2026-03-02', week_end: '2026-03-08', steps: 82045 },
     ],
     'Leigeme': [
         { week_start: '2026-01-12', week_end: '2026-01-18', steps: 37615 },
@@ -57,6 +61,7 @@ const realData: Record<string, WeekEntry[]> = {
         { week_start: '2026-02-09', week_end: '2026-02-15', steps: 53486 },
         { week_start: '2026-02-16', week_end: '2026-02-22', steps: 81073 },
         { week_start: '2026-02-23', week_end: '2026-03-01', steps: 45666 },
+        { week_start: '2026-03-02', week_end: '2026-03-08', steps: 41435 },
     ],
     'Derek': [
         { week_start: '2026-01-12', week_end: '2026-01-18', steps: 24767 },
@@ -66,6 +71,7 @@ const realData: Record<string, WeekEntry[]> = {
         { week_start: '2026-02-09', week_end: '2026-02-15', steps: 30615 },
         { week_start: '2026-02-16', week_end: '2026-02-22', steps: 26455 },
         { week_start: '2026-02-23', week_end: '2026-03-01', steps: 27421 },
+        { week_start: '2026-03-02', week_end: '2026-03-08', steps: 30734 },
     ],
 };
 
