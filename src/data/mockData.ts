@@ -80,8 +80,8 @@ const buildHistory = (weeks: WeekEntry[]): StepEntry[] => {
     const history: StepEntry[] = [];
     for (const week of weeks) {
         const start = new Date(week.week_start + 'T12:00:00Z');
-        const dailySteps = Math.round(week.steps / 7);
-        for (let i = 0; i < 7; i++) {
+        const dailySteps = Math.round(week.steps / 8);
+        for (let i = 0; i < 8; i++) {
             const d = new Date(start);
             d.setDate(d.getDate() + i);
             history.push({ date: d.toISOString().split('T')[0], steps: dailySteps });
